@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dulces Momentos | Alquileres y Repostería</title>
+  <meta name="description" content="Alquiler de decoración para eventos, escenografías con globos y repostería artesanal. Creamos celebraciones memorables y tortas personalizadas.">
+  <meta name="keywords" content="dulces momentos, decoracion de fiestas, tortas de autor, pasteleria artesanal, cumpleanos exclusivos, ambientacion de eventos">
+  <meta property="og:title" content="Dulces Momentos | Alquileres y Repostería">
+  <meta property="og:description" content="Diseño escenográfico y alta repostería artesanal para cumpleaños y eventos únicos.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon Monogram -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/logo-dulces-momentos.png">
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css?v=7">
+  <link rel="stylesheet" href="css/animations.css?v=7">
+
+  <!-- Google Fonts: Playfair Display + Plus Jakarta Sans -->
+  <!-- Non-blocking: a slow fonts CDN must never stall the page or its scripts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+</head>
+<body>
+
+  <!-- =====================================================
+       INTRO / SPLASH SCREEN
+       ===================================================== -->
+  <div id="intro-screen" role="dialog" aria-modal="true" aria-label="Bienvenida Dulces Momentos">
+    <div class="intro-bg-gradient"></div>
+    <canvas id="intro-canvas"></canvas>
+
+    <div class="intro-stage">
+
+      <!-- Spinning ring + monogram -->
+      <div class="intro-logo-ring">
+        <!-- SVG ring injected by JS -->
+        <div class="intro-monogram">
+          <img src="assets/images/logo-dulces-momentos.png" alt="" width="96" height="96">
+        </div>
+      </div>
+
+      <!-- Brand name: chars cascade in via JS -->
+      <p class="intro-brand-name" aria-label="Dulces Momentos">Dulces Momentos</p>
+
+      <!-- Tagline -->
+      <p class="intro-tagline">Alquileres y Repostería</p>
+
+      <!-- Dot loader -->
+      <div class="intro-dots" aria-hidden="true">
+        <div class="intro-dot"></div>
+        <div class="intro-dot"></div>
+        <div class="intro-dot"></div>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="intro-progress-wrap" aria-hidden="true">
+        <div class="intro-progress-bar"></div>
+      </div>
+
+    </div>
+  </div>
+  <!-- END INTRO SCREEN -->
+
+  <!-- =====================================================
+       SITE CONTENT (wraps everything, fades in after intro)
+       ===================================================== -->
+  <div class="site-content">
+
+  <!-- Confetti Canvas (Triggered on WhatsApp conversion) -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Atelier Top Bar — Animated Ticker -->
+  <div class="atelier-topbar">
+    <div class="topbar-ticker-wrap">
+      <div class="topbar-ticker" id="topbarTicker">
+        <span>✦ ALQUILERES Y REPOSTERÍA</span>
+        <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+        <span>✦ AGENDA PRIVADA 2026–2027 — CUPOS LIMITADOS</span>
+        <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+        <span>✦ BOCETO DE DISEÑO EXCLUSIVO CON CADA EVENTO</span>
+        <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+        <span>✦ TORTAS ARTESANALES · DECORACIÓN · AMBIENTACIÓN</span>
+        <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+        <span>✦ ALQUILERES Y REPOSTERÍA</span>
+        <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+        <span>✦ AGENDA PRIVADA 2026–2027 — CUPOS LIMITADOS</span>
+        <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+        <span>✦ BOCETO DE DISEÑO EXCLUSIVO CON CADA EVENTO</span>
+        <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+        <span>✦ TORTAS ARTESANALES · DECORACIÓN · AMBIENTACIÓN</span>
+        <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand-logo" id="brandLogoLink">
+        <div class="brand-monogram">
+          <img src="assets/images/logo-dulces-momentos.png" alt="" width="52" height="52">
+        </div>
+        <div class="brand-info">
+          <span class="brand-title">Dulces Momentos</span>
+          <span class="brand-subtitle">Alquileres y Repostería</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav>
+        <ul class="nav-menu" id="primaryNav">
+          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li><a href="#servicios" class="nav-link">Servicios</a></li>
+          <li><a href="#tortas" class="nav-link">Tortas</a></li>
+          <li><a href="#cotizador" class="nav-link">Calculador</a></li>
+          <li><a href="#galeria" class="nav-link">Galería</a></li>
+          <li><a href="#filosofia" class="nav-link">Filosofía</a></li>
+          <li><a href="#pagos" class="nav-link">Pagos</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#cotizador" class="btn btn-primary" id="btnNavCta">
+          <span>Diseñar Celebración</span>
+        </a>
+        <button class="menu-toggle" id="menuToggleBtn" aria-label="Abrir menú">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       HERO SECTION (HAUTE COUTURE EDITORIAL)
+       ======================================================================== -->
+  <section class="hero-section" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-editorial-badge">
+          <span>ESCENOGRAFÍAS & PASTELERÍA ESCULTURAL</span>
+        </div>
+
+        <h1 class="hero-title">
+          El Arte de Celebrar<br>
+          <em>Momentos Inolvidables.</em>
+        </h1>
+
+        <p class="hero-description">
+          En <strong>Dulces Momentos</strong> concebimos cada fiesta y cumpleaños como una experiencia estética irrepetible. Fusionamos instalaciones orgánicas con globos de autor, fondos decorativos envolventes y alta pastelería artesanal donde el sabor y la escultura dialogan en perfecta armonía.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#cotizador" class="btn btn-primary" id="btnHeroPlan">
+            <span>Cotizar Celebración</span>
+          </a>
+          <a href="#galeria" class="btn btn-editorial-outline" id="btnHeroGallery">
+            <span>Explorar Galería</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics-strip">
+          <div class="metric-strip-item">
+            <div class="metric-strip-number" data-count="500" data-suffix="+">0+</div>
+            <div class="metric-strip-label">Obras de Autor</div>
+          </div>
+          <div class="metric-strip-item">
+            <div class="metric-strip-number" data-count="100" data-suffix="%">0%</div>
+            <div class="metric-strip-label">Bocetos Únicos</div>
+          </div>
+          <div class="metric-strip-item">
+            <div class="metric-strip-number" data-count="5.0" data-suffix="★">0★</div>
+            <div class="metric-strip-label">Calidad & Sabor</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Architectural Hero Diptych Frame -->
+      <div class="hero-art-showcase">
+        <div class="art-frame-master">
+          <div class="art-frame-inner">
+            <img src="assets/images/decoracion-neon-esmeralda.jpg" alt="Decoración de 15 años con arco de globos verde esmeralda, marfil y plata y letrero de neón de feliz cumpleaños" id="heroMainImage">
+            <div class="art-frame-caption">
+              <div>
+                <span class="caption-label">Instalación Escénica</span>
+                <span class="caption-title">Dulces Momentos</span>
+              </div>
+              <span style="font-size: 0.72rem; letter-spacing: 2px; color: var(--cyan-light);">[ 2026 ]</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Overlapping Inset Mini Frame -->
+        <div class="art-frame-inset">
+          <img src="assets/images/torta-rosa-dorado.jpg" alt="Torta rosa personalizada con abanicos rosa y dorado y perlas doradas">
+          <div class="inset-caption">
+            <span>Tortas Personalizadas</span>
+            <span style="color: var(--cyan-light);">Rosa & Dorado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SERVICES SECTION (EDITORIAL ROMAN CARDS)
+       ======================================================================== -->
+  <section class="services-section" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">[ DISCIPLINAS CREATIVAS ]</span>
+        <h2 class="section-title">El Dominio del Espacio y el <em class="gradient-editorial">Sabor</em></h2>
+        <p class="section-subtitle">
+          Cada detalle es concebido bajo estándares de alta costura para lograr una atmósfera inolvidable y atemporal.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card" id="serviceCardDecoracion">
+          <span class="service-roman-num">I</span>
+          <h3 class="service-title">Decoración de Fiestas & Escenografías</h3>
+          <p class="service-desc">
+            Instalaciones escultóricas con globos biodegradables de calidad prémium, arcos orgánicos de escala arquitectónica y fondos decorativos con iluminación de autor.
+          </p>
+          <ul class="service-features-list">
+            <li>Arcos orgánicos & cascadas cromáticas</li>
+            <li>Paneles textiles, mamparas & letreros neón</li>
+            <li>Mobiliario en cilindro y pedestales de mármol</li>
+          </ul>
+          <a href="#cotizador" class="service-link">Consultar Espacio &rarr;</a>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card" id="serviceCardTortas">
+          <span class="service-roman-num">II</span>
+          <h3 class="service-title">Tortas de Autor & Escultura en Azúcar</h3>
+          <p class="service-desc">
+            Obras de alta pastelería ejecutadas con técnicas contemporáneas: texturas geoda con cristales de azúcar, crema de mantequilla de alta precisión y sabores nobles.
+          </p>
+          <ul class="service-features-list">
+            <li>Diseños botánicos, geodas & arte geométrico</li>
+            <li>Rellenos de Fresa con Crema, Arequipe y Choco-Arequipe</li>
+            <li>Pisos múltiples con acabados de alta definición</li>
+          </ul>
+          <a href="#cotizador" class="service-link">Explorar Sabores &rarr;</a>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card" id="serviceCardCumpleanos">
+          <span class="service-roman-num">III</span>
+          <h3 class="service-title">Cumpleaños & Fechas de Hito</h3>
+          <p class="service-desc">
+            Conceptualización estética integral para celebraciones trascendentes: infantiles de ensueño, XV Años y aniversarios de década con montaje completo.
+          </p>
+          <ul class="service-features-list">
+            <li>Números luminosos gigantes con bombillas cálidas</li>
+            <li>Espacios escenográficos para sesiones fotográficas</li>
+            <li>Montaje impecable y puntual en salón o residencia</li>
+          </ul>
+          <a href="#cotizador" class="service-link">Planificar Hito &rarr;</a>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card" id="serviceCardCandyBar">
+          <span class="service-roman-num">IV</span>
+          <h3 class="service-title">Mesas Dulces & Alta Degustación</h3>
+          <p class="service-desc">
+            Estaciones de postres gourmet dispuestas en vajilla de cristal y pedestales finos: macarons franceses artesanales, ponquecitos de diseño y bocadillos selectos.
+          </p>
+          <ul class="service-features-list">
+            <li>Macarons cromáticamente coordinados</li>
+            <li>Vasitos de degustación y paletas de torta artísticas</li>
+            <li>Papelería tipográfica y etiquetas exclusivas</li>
+          </ul>
+          <a href="#cotizador" class="service-link">Ver Opciones &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       STANDARD CAKE PLAN (SIZES, FILLINGS, TIERS)
+       ======================================================================== -->
+  <section class="cakes-section" id="tortas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">[ PLAN ESTÁNDAR ]</span>
+        <h2 class="section-title">Tortas para Cada <em class="gradient-editorial">Celebración</em></h2>
+        <p class="section-subtitle">
+          Elige el tamaño que mejor se adapte a tu evento. Todos los precios son referenciales para tortas de un piso.
+        </p>
+      </div>
+
+      <div class="cake-sizes-grid" data-reveal="fade-up">
+        <article class="cake-size-card">
+          <h3 class="cake-size-name">Pequeña</h3>
+          <p class="cake-size-price">$25</p>
+          <p class="cake-size-portions">Aprox. 10 porciones</p>
+          <p class="cake-size-desc">Ideal para compartir en reuniones íntimas o en familia.</p>
+        </article>
+        <article class="cake-size-card cake-size-card--featured">
+          <span class="cake-badge">La más popular</span>
+          <h3 class="cake-size-name">Mediana</h3>
+          <p class="cake-size-price">$35</p>
+          <p class="cake-size-portions">Aprox. 20 porciones</p>
+          <p class="cake-size-desc">La favorita para cumpleaños y festejos con amigos.</p>
+        </article>
+        <article class="cake-size-card">
+          <h3 class="cake-size-name">Grande</h3>
+          <p class="cake-size-price">$50</p>
+          <p class="cake-size-portions">Aprox. 35 porciones</p>
+          <p class="cake-size-desc">Perfecta para fiestas grandes y momentos inolvidables.</p>
+        </article>
+      </div>
+
+      <div class="cake-extras-grid" data-reveal="fade-up">
+        <div class="cake-extra-card">
+          <h3 class="cake-extra-title">Rellenos</h3>
+          <ul class="cake-fillings-list">
+            <li>Fresa con Crema</li>
+            <li>Arequipe</li>
+            <li>Choco-Arequipe</li>
+          </ul>
+          <p class="cake-extra-note">¿Prefieres otro sabor? También puedes solicitar tu relleno favorito.</p>
+        </div>
+
+        <div class="cake-extra-card">
+          <h3 class="cake-extra-title">Tortas de Niveles</h3>
+          <ul class="cake-tiers-list">
+            <li><strong>1 piso:</strong> precios del Plan Estándar.</li>
+            <li><strong>2 o más pisos:</strong> diseño 100% personalizado, con cotización según tu foto de referencia.</li>
+          </ul>
+          <a href="#cotizador" class="btn btn-primary" id="btnCakesQuote"><span>Cotizar mi Torta</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       INTERACTIVE PARTY PLANNER & CALCULATOR
+       ======================================================================== -->
+  <section class="calculator-section" id="cotizador">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">[ HERRAMIENTA INTERACTIVA ]</span>
+        <h2 class="section-title">Diseña Tu Celebración a <em class="gradient-editorial">Medida</em></h2>
+        <p class="section-subtitle">
+          Elige el tipo de celebración y los servicios que necesitas, y cotiza directo por WhatsApp.
+        </p>
+      </div>
+
+      <div class="calculator-card">
+        <div class="calc-grid calc-grid--single">
+          <div class="calc-form-side">
+            <!-- Step 1: Tipo de Evento -->
+            <div class="calc-step">
+              <div class="calc-step-label">
+                <span class="step-num">01</span>
+                <span>Tipo de Celebración</span>
+              </div>
+              <div class="options-grid">
+                <div class="option-pill">
+                  <input type="radio" name="event_type" id="ev_infantil" value="infantil">
+                  <label for="ev_infantil">
+                    <span>Infantil</span>
+                    <span class="option-tag">Temático</span>
+                  </label>
+                </div>
+                <div class="option-pill">
+                  <input type="radio" name="event_type" id="ev_adulto" value="adulto" checked>
+                  <label for="ev_adulto">
+                    <span>Adulto</span>
+                    <span class="option-tag">Hito / Década</span>
+                  </label>
+                </div>
+                <div class="option-pill">
+                  <input type="radio" name="event_type" id="ev_quince" value="quince">
+                  <label for="ev_quince">
+                    <span>XV Años</span>
+                    <span class="option-tag">Quinceañera</span>
+                  </label>
+                </div>
+                <div class="option-pill">
+                  <input type="radio" name="event_type" id="ev_babyshower" value="babyshower">
+                  <label for="ev_babyshower">
+                    <span>Bienvenida al Bebé</span>
+                    <span class="option-tag">Revelación</span>
+                  </label>
+                </div>
+                <div class="option-pill">
+                  <input type="radio" name="event_type" id="ev_tematica" value="tematica">
+                  <label for="ev_tematica">
+                    <span>Fiesta Temática</span>
+                    <span class="option-tag">Privada</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Servicios -->
+            <div class="calc-step">
+              <div class="calc-step-label">
+                <span class="step-num">02</span>
+                <span>Servicios Requeridos</span>
+              </div>
+              <div class="services-select-grid">
+                <div class="service-choice-card">
+                  <input type="checkbox" name="service_addon" id="srv_decoracion" value="decoracion" checked>
+                  <label for="srv_decoracion">
+                    <div class="check-circle">✓</div>
+                    <div class="service-choice-info">
+                      <strong>Escenografía & Globos</strong>
+                      <span>Arcos orgánicos y fondos de autor</span>
+                    </div>
+                  </label>
+                </div>
+
+                <div class="service-choice-card">
+                  <input type="checkbox" name="service_addon" id="srv_torta" value="torta" checked>
+                  <label for="srv_torta">
+                    <div class="check-circle">✓</div>
+                    <div class="service-choice-info">
+                      <strong>Torta de Autor</strong>
+                      <span>Repostería escultórica personalizada</span>
+                    </div>
+                  </label>
+                </div>
+
+                <div class="service-choice-card">
+                  <input type="checkbox" name="service_addon" id="srv_candybar" value="candybar">
+                  <label for="srv_candybar">
+                    <div class="check-circle">✓</div>
+                    <div class="service-choice-info">
+                      <strong>Mesa Dulce Gourmet</strong>
+                      <span>Macarons, ponquecitos y degustación</span>
+                    </div>
+                  </label>
+                </div>
+
+                <div class="service-choice-card">
+                  <input type="checkbox" name="service_addon" id="srv_neon" value="neon_mobiliario" checked>
+                  <label for="srv_neon">
+                    <div class="check-circle">✓</div>
+                    <div class="service-choice-info">
+                      <strong>Mobiliario & Neón</strong>
+                      <span>Pedestales finos e iluminación</span>
+                    </div>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Cake details (shown only when "Torta de Autor" is checked) -->
+            <div class="calc-step cake-step" id="cakeStep" hidden>
+              <div class="calc-step-label">
+                <span class="step-num">03</span>
+                <span>Detalles de tu Torta</span>
+              </div>
+
+              <div class="cake-field">
+                <label class="cake-field-label" for="cakeGuests">Cantidad de personas</label>
+                <input type="number" id="cakeGuests" class="form-control cake-guests-input" min="1" step="1" inputmode="numeric" placeholder="Ej. 20">
+                <p class="cake-hint" id="cakeGuestsHint" aria-live="polite"></p>
+              </div>
+
+              <fieldset class="cake-field">
+                <legend class="cake-field-label">Tamaño</legend>
+                <div class="options-grid">
+                  <div class="option-pill">
+                    <input type="radio" name="cake_size" id="size_pequena" value="pequena">
+                    <label for="size_pequena"><span>Pequeña</span><span class="option-tag">$25 · ~10 porciones</span></label>
+                  </div>
+                  <div class="option-pill">
+                    <input type="radio" name="cake_size" id="size_mediana" value="mediana">
+                    <label for="size_mediana"><span>Mediana</span><span class="option-tag">$35 · ~20 porciones</span></label>
+                  </div>
+                  <div class="option-pill">
+                    <input type="radio" name="cake_size" id="size_grande" value="grande">
+                    <label for="size_grande"><span>Grande</span><span class="option-tag">$50 · ~35 porciones</span></label>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="cake-field">
+                <legend class="cake-field-label">Relleno</legend>
+                <div class="options-grid">
+                  <div class="option-pill">
+                    <input type="radio" name="cake_filling" id="fill_fresa" value="fresa">
+                    <label for="fill_fresa"><span>Fresa con Crema</span></label>
+                  </div>
+                  <div class="option-pill">
+                    <input type="radio" name="cake_filling" id="fill_arequipe" value="arequipe">
+                    <label for="fill_arequipe"><span>Arequipe</span></label>
+                  </div>
+                  <div class="option-pill">
+                    <input type="radio" name="cake_filling" id="fill_choco" value="choco_arequipe">
+                    <label for="fill_choco"><span>Choco-Arequipe</span></label>
+                  </div>
+                  <div class="option-pill">
+                    <input type="radio" name="cake_filling" id="fill_otro" value="otro" aria-controls="cakeFillingOther" aria-expanded="false">
+                    <label for="fill_otro"><span>Otro</span></label>
+                  </div>
+                </div>
+                <input type="text" id="cakeFillingOther" class="form-control cake-filling-other" maxlength="60" placeholder="¿Cuál relleno prefieres?" aria-label="Relleno preferido" hidden>
+              </fieldset>
+
+              <fieldset class="cake-field">
+                <legend class="cake-field-label">Pisos</legend>
+                <div class="options-grid">
+                  <div class="option-pill">
+                    <input type="radio" name="cake_tiers" id="tiers_1" value="1" checked>
+                    <label for="tiers_1"><span>1 piso</span></label>
+                  </div>
+                  <div class="option-pill">
+                    <input type="radio" name="cake_tiers" id="tiers_2plus" value="2plus" aria-controls="cakeTiersNote" aria-expanded="false">
+                    <label for="tiers_2plus"><span>2 o más pisos</span></label>
+                  </div>
+                </div>
+                <p class="cake-note" id="cakeTiersNote" hidden>Cotización personalizada: envíanos tu foto de referencia por WhatsApp.</p>
+              </fieldset>
+
+              <p class="cake-price" id="cakePrice" aria-live="polite" hidden></p>
+            </div>
+
+            <div class="calc-cta-group">
+              <a href="#" class="btn btn-whatsapp" id="btnWhatsappQuote" style="width: 100%;">
+                <span>Cotizar por WhatsApp</span>
+              </a>
+              <p style="text-align: center; font-size: 0.72rem; letter-spacing: 1px; color: var(--text-muted); margin-top: 12px; text-transform: uppercase;">
+                Respuesta personalizada en minutos
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       PORTFOLIO / GALLERY (EDITORIAL HIGH FASHION)
+       ======================================================================== -->
+  <section class="gallery-section" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">[ ARCHIVO VISUAL ]</span>
+        <h2 class="section-title">Galería de <em class="gradient-editorial">Creaciones</em></h2>
+        <p class="section-subtitle">
+          Una selección de montajes y pastelería realizados bajo la impronta de nuestra casa: balance, audacia cromática y pulcritud.
+        </p>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Todas las Obras</button>
+        <button class="filter-btn" data-filter="decoracion">Escenografías</button>
+        <button class="filter-btn" data-filter="tortas">Tortas de Autor</button>
+        <button class="filter-btn" data-filter="cumpleanos">Cumpleaños</button>
+        <button class="filter-btn" data-filter="candybar">Mesas Dulces</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid" id="portfolioGrid">
+        <!-- 1: Hello Kitty 15 -->
+        <div class="gallery-item" data-category="decoracion">
+          <img src="assets/images/decoracion-hello-kitty-15.jpg" alt="Montaje de 15 años con temática Hello Kitty, silla blanca, panel brillante y globos rosa, rojo y plata">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Decoración Temática</span>
+            <h4 class="gallery-title">15 Años Hello Kitty</h4>
+            <span class="gallery-detail">Rosa, rojo y plata con silla principal</span>
+          </div>
+        </div>
+
+        <!-- 2: White and gold cake -->
+        <div class="gallery-item" data-category="tortas">
+          <img src="assets/images/torta-blanca-dorada.jpg" alt="Torta blanca con adorno dorado de feliz cumpleaños y perlas doradas">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Pastelería Clásica</span>
+            <h4 class="gallery-title">Torta Blanca & Dorado</h4>
+            <span class="gallery-detail">Crema de mantequilla marfil con perlas doradas</span>
+          </div>
+        </div>
+
+        <!-- 3: Black and silver birthday -->
+        <div class="gallery-item" data-category="cumpleanos">
+          <img src="assets/images/cumpleanos-negro-plata.jpg" alt="Decoración de cumpleaños con globos negros, blancos y plateados y letras de feliz cumpleaños">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Cumpleaños</span>
+            <h4 class="gallery-title">Cumpleaños Negro & Plata</h4>
+            <span class="gallery-detail">Globos cromados con pedestales dorados</span>
+          </div>
+        </div>
+
+        <!-- 4: Cake and cupcakes -->
+        <div class="gallery-item" data-category="candybar">
+          <img src="assets/images/torta-cupcakes-tematicos.jpg" alt="Torta celeste temática con ponquecitos decorados con letras de colores">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Torta & Ponquecitos</span>
+            <h4 class="gallery-title">Conjunto Temático Infantil</h4>
+            <span class="gallery-detail">Torta celeste con ponquecitos personalizados</span>
+          </div>
+        </div>
+
+        <!-- 5: Two-tier cake -->
+        <div class="gallery-item" data-category="tortas">
+          <img src="assets/images/torta-dos-pisos.jpg" alt="Torta de dos pisos rosa y fucsia con flores, casita y personajes infantiles">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Tortas de Pisos</span>
+            <h4 class="gallery-title">Torta 2 Pisos Temática</h4>
+            <span class="gallery-detail">Fucsia y rosa con flores y personajes</span>
+          </div>
+        </div>
+
+        <!-- 6: Round balloon arch -->
+        <div class="gallery-item" data-category="decoracion">
+          <img src="assets/images/arco-circular-globos.jpg" alt="Arco circular de globos azul, rosa, vinotinto y dorado con letrero de neón">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Bienvenida al Bebé</span>
+            <h4 class="gallery-title">Arco Circular de Globos</h4>
+            <span class="gallery-detail">Azul, rosa y dorado con neón</span>
+          </div>
+        </div>
+        <!-- 7: decoracion-blancanieves.jpg -->
+        <div class="gallery-item" data-category="decoracion">
+          <img src="assets/images/decoracion-blancanieves.jpg" alt="Decoración temática de Blancanieves con columna de globos rojos y margaritas, mesas doradas y césped" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Decoración Temática</span>
+            <h4 class="gallery-title">Blancanieves</h4>
+            <span class="gallery-detail">Columna de globos rojos con flores y césped</span>
+          </div>
+        </div>
+
+        <!-- 8: torta-videojuegos.jpg -->
+        <div class="gallery-item" data-category="tortas">
+          <img src="assets/images/torta-videojuegos.jpg" alt="Torta azul de videojuegos con control, audífonos y número 17" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Tortas Temáticas</span>
+            <h4 class="gallery-title">Torta de Videojuegos</h4>
+            <span class="gallery-detail">Azul con control y audífonos</span>
+          </div>
+        </div>
+
+        <!-- 9: cumpleanos-superheroe.jpg -->
+        <div class="gallery-item" data-category="cumpleanos">
+          <img src="assets/images/cumpleanos-superheroe.jpg" alt="Decoración de cumpleaños de superhéroe con arco de globos rojos, dorados y celestes" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Cumpleaños</span>
+            <h4 class="gallery-title">Superhéroe</h4>
+            <span class="gallery-detail">Globos rojo, dorado y celeste</span>
+          </div>
+        </div>
+
+        <!-- 10: decoracion-cerezas.jpg -->
+        <div class="gallery-item" data-category="decoracion">
+          <img src="assets/images/decoracion-cerezas.jpg" alt="Arco de globos rojos, rosados y blancos con detalles de cerezas" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Decoración</span>
+            <h4 class="gallery-title">Arco de Cerezas</h4>
+            <span class="gallery-detail">Rojo, rosa y blanco</span>
+          </div>
+        </div>
+
+        <!-- 11: torta-lila.jpg -->
+        <div class="gallery-item" data-category="tortas">
+          <img src="assets/images/torta-lila.jpg" alt="Torta lila en degradado con perlas blancas y adorno de feliz cumpleaños" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Pastelería Clásica</span>
+            <h4 class="gallery-title">Torta Lila</h4>
+            <span class="gallery-detail">Degradado lila con perlas</span>
+          </div>
+        </div>
+
+        <!-- 12: mesa-dulces-infantil.jpg -->
+        <div class="gallery-item" data-category="candybar">
+          <img src="assets/images/mesa-dulces-infantil.jpg" alt="Mesa de dulces infantil al aire libre con arco de globos de colores y personajes de payaso" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Mesa de Dulces</span>
+            <h4 class="gallery-title">Fiesta Infantil al Aire Libre</h4>
+            <span class="gallery-detail">Mesa de dulces con globos de colores</span>
+          </div>
+        </div>
+
+        <!-- 13: cumpleanos-futbol.jpg -->
+        <div class="gallery-item" data-category="cumpleanos">
+          <img src="assets/images/cumpleanos-futbol.jpg" alt="Decoración de cumpleaños de fútbol con panel azul, letrero de neón y globos azules, rojos y dorados" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Cumpleaños</span>
+            <h4 class="gallery-title">Temática de Fútbol</h4>
+            <span class="gallery-detail">Azul, rojo y dorado con neón</span>
+          </div>
+        </div>
+
+        <!-- 14: torta-pokemon.jpg -->
+        <div class="gallery-item" data-category="tortas">
+          <img src="assets/images/torta-pokemon.jpg" alt="Torta de dos pisos con temática Pokémon en amarillo, rojo y negro" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Tortas de Pisos</span>
+            <h4 class="gallery-title">Torta Pokémon</h4>
+            <span class="gallery-detail">Dos pisos amarillo, rojo y negro</span>
+          </div>
+        </div>
+
+        <!-- 15: decoracion-azul-plata.jpg -->
+        <div class="gallery-item" data-category="decoracion">
+          <img src="assets/images/decoracion-azul-plata.jpg" alt="Arco orgánico de globos azules, blancos y plateados con burbujas transparentes" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Decoración</span>
+            <h4 class="gallery-title">Azul & Plata</h4>
+            <span class="gallery-detail">Arco orgánico con burbujas</span>
+          </div>
+        </div>
+
+        <!-- 16: torta-beisbol.jpg -->
+        <div class="gallery-item" data-category="tortas">
+          <img src="assets/images/torta-beisbol.jpg" alt="Torta de béisbol con costuras rojas, guantes, bates y número 7" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Tortas Temáticas</span>
+            <h4 class="gallery-title">Torta de Béisbol</h4>
+            <span class="gallery-detail">Costuras, guante y número 7</span>
+          </div>
+        </div>
+
+        <!-- 17: cumpleanos-musical.jpg -->
+        <div class="gallery-item" data-category="cumpleanos">
+          <img src="assets/images/cumpleanos-musical.jpg" alt="Decoración de cumpleaños con temática musical y columnas de globos rosa, lila y plata" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Cumpleaños</span>
+            <h4 class="gallery-title">Temática Musical</h4>
+            <span class="gallery-detail">Rosa, lila y plata</span>
+          </div>
+        </div>
+
+        <!-- 18: decoracion-romantica.jpg -->
+        <div class="gallery-item" data-category="decoracion">
+          <img src="assets/images/decoracion-romantica.jpg" alt="Montaje romántico con cortinas blancas, luces cálidas, flores e iniciales" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Decoración</span>
+            <h4 class="gallery-title">Montaje Romántico</h4>
+            <span class="gallery-detail">Cortinas, luces y flores</span>
+          </div>
+        </div>
+
+        <!-- 19: torta-motocross.jpg -->
+        <div class="gallery-item" data-category="tortas">
+          <img src="assets/images/torta-motocross.jpg" alt="Torta blanca y negra de motocross con moto y banderas a cuadros" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Tortas Temáticas</span>
+            <h4 class="gallery-title">Torta de Motocross</h4>
+            <span class="gallery-detail">Blanco y negro con moto</span>
+          </div>
+        </div>
+
+        <!-- 20: decoracion-dia-madre.jpg -->
+        <div class="gallery-item" data-category="decoracion">
+          <img src="assets/images/decoracion-dia-madre.jpg" alt="Decoración del Día de la Madre con arco de globos rosa y oro rosa y panel personalizado" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Decoración</span>
+            <h4 class="gallery-title">Día de la Madre</h4>
+            <span class="gallery-detail">Rosa y oro rosa</span>
+          </div>
+        </div>
+
+        <!-- 21: torta-rosa-globos.jpg -->
+        <div class="gallery-item" data-category="tortas">
+          <img src="assets/images/torta-rosa-globos.jpg" alt="Torta rosa con lazos y perlas doradas junto a globos en tonos oro rosa" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-badge">Pastelería Clásica</span>
+            <h4 class="gallery-title">Torta Rosa con Lazos</h4>
+            <span class="gallery-detail">Rosa con perlas doradas</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-more">
+        <button type="button" class="btn btn-editorial-outline" id="galleryMoreBtn">
+          <span>Ver más fotos</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       PHILOSOPHY SECTION
+       ======================================================================== -->
+  <section class="why-us-section" id="filosofia">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-card">
+          <span class="why-roman">01</span>
+          <h4 class="why-title serif-title">Cero Plantillas</h4>
+          <p class="why-text">Cada proyecto parte de una hoja en blanco y un boceto personalizado. No repetimos paletas ni esquemas genéricos.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-roman">02</span>
+          <h4 class="why-title serif-title">Pastelería de Origen</h4>
+          <p class="why-text">Nuestras tortas se hornean artesanalmente con mantequilla genuina, chocolates puros y reducción de frutas naturales.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-roman">03</span>
+          <h4 class="why-title serif-title">Puntualidad Absoluta</h4>
+          <p class="why-text">Llegamos con 3 a 4 horas de margen. Cuando el primer invitado ingresa, todo el escenario respira perfección.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-roman">04</span>
+          <h4 class="why-title serif-title">Látex de Calidad Profesional</h4>
+          <p class="why-text">Globos de látex 100% biodegradables de ultra densidad que conservan su tensión y acabado mate durante toda la jornada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FAQ SECTION
+       ======================================================================== -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">[ CONSULTAS FRECUENTES ]</span>
+        <h2 class="section-title">Detalles del <em class="gradient-editorial">Servicio</em></h2>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Con cuánta antelación se debe agendar la fecha?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sugerimos reservar con 3 a 5 semanas de margen para garantizar la exclusividad de tu fecha y elaborar el boceto digital correspondiente. Para fechas de alta demanda en fines de semana, recomendamos 2 meses previos.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Es posible seleccionar rellenos y acabados personalizados?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Completamente. Ofrecemos rellenos de Fresa con Crema, Arequipe y Choco-Arequipe. Si prefieres otro sabor, también puedes solicitar tu relleno favorito. Todo horneado artesanalmente desde cero.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿El servicio comprende tanto montaje como desmontaje?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí. Coordinamos la logística integral: arribamos con antelación suficiente a la locación (salón, quinta o residencia particular) y retiramos todas las estructuras y pedestales al finalizar el evento.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Cómo se formaliza la reserva?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>El bloqueo de agenda se concreta mediante un anticipo del 50%. El 50% restante se cancela el día de la entrega. Consulta los datos de pago en la sección <a href="#pagos">Reserva & Métodos de Pago</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       RESERVATION & PAYMENT METHODS
+       ======================================================================== -->
+  <section class="payments-section" id="pagos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">[ RESERVA & PAGOS ]</span>
+        <h2 class="section-title">Reserva & Métodos de <em class="gradient-editorial">Pago</em></h2>
+        <p class="section-subtitle">
+          Asegura tu fecha con un anticipo y cancela el saldo el día de la entrega.
+        </p>
+      </div>
+
+      <div class="reservation-steps" data-reveal="fade-up">
+        <div class="reservation-step">
+          <span class="reservation-pct">50%</span>
+          <strong>Anticipo</strong>
+          <span>Para reservar la fecha de tu celebración.</span>
+        </div>
+        <div class="reservation-step">
+          <span class="reservation-pct">50%</span>
+          <strong>Saldo restante</strong>
+          <span>Se cancela el día de la entrega.</span>
+        </div>
+      </div>
+
+      <div class="payments-grid" data-reveal="fade-up">
+        <article class="payment-card">
+          <h3 class="payment-title">Pago Móvil</h3>
+          <dl class="payment-list">
+            <div class="payment-row">
+              <dt>Banco</dt>
+              <dd>Banco de Venezuela</dd>
+            </div>
+            <div class="payment-row">
+              <dt>C.I.</dt>
+              <dd>30.165.884</dd>
+              <button type="button" class="copy-btn" data-copy="30165884" data-copy-label="C.I." aria-label="Copiar C.I. 30.165.884">Copiar</button>
+            </div>
+            <div class="payment-row">
+              <dt>Teléfono</dt>
+              <dd>0424-2073590</dd>
+              <button type="button" class="copy-btn" data-copy="04242073590" data-copy-label="Teléfono" aria-label="Copiar teléfono 0424-2073590">Copiar</button>
+            </div>
+          </dl>
+        </article>
+
+        <article class="payment-card">
+          <h3 class="payment-title">Zinli</h3>
+          <dl class="payment-list">
+            <div class="payment-row">
+              <dt>Correo</dt>
+              <dd class="payment-email">dm.25dulcesmomentos@gmail.com</dd>
+              <button type="button" class="copy-btn" data-copy="dm.25dulcesmomentos@gmail.com" data-copy-label="Correo" aria-label="Copiar correo de Zinli">Copiar</button>
+            </div>
+          </dl>
+        </article>
+
+        <article class="payment-card">
+          <h3 class="payment-title">Binance</h3>
+          <dl class="payment-list">
+            <div class="payment-row">
+              <dt>Binance Pay ID</dt>
+              <dd>1265191199</dd>
+              <button type="button" class="copy-btn" data-copy="1265191199" data-copy-label="Binance Pay ID" aria-label="Copiar Binance Pay ID 1265191199">Copiar</button>
+            </div>
+          </dl>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CONTACT SECTION
+       ======================================================================== -->
+  <section class="contact-section" id="contacto">
+    <div class="container">
+      <div class="contact-card-master">
+        <div class="contact-info-col">
+          <div>
+            <span class="section-tag">[ CONTACTO DIRECTO ]</span>
+            <h3 class="serif-title">Iniciemos el <em class="gradient-editorial">Diseño</em></h3>
+            <p>
+              Compártenos la fecha, estilo y escala de tu celebración. Te responderemos con disponibilidad y una propuesta curada.
+            </p>
+          </div>
+
+          <div class="direct-channels">
+            <div class="channel-item">
+              <span class="channel-icon">✦</span>
+              <div class="channel-detail">
+                <span>Canal de WhatsApp</span>
+                <strong>+58 424-1238023</strong>
+              </div>
+            </div>
+            <div class="channel-item">
+              <span class="channel-icon">✦</span>
+              <div class="channel-detail">
+                <span>WhatsApp Adicional</span>
+                <strong>0424-2073590</strong>
+              </div>
+            </div>
+            <div class="channel-item">
+              <span class="channel-icon">✦</span>
+              <div class="channel-detail">
+                <span>Instagram</span>
+                <strong><a href="https://instagram.com/dulcesmomentos" target="_blank" rel="noopener" class="channel-link">@dulcesmomentos</a></strong>
+              </div>
+            </div>
+            <div class="channel-item">
+              <span class="channel-icon">✦</span>
+              <div class="channel-detail">
+                <span>Área de Cobertura</span>
+                <strong>Salones & Locaciones Privadas</strong>
+              </div>
+            </div>
+            <div class="channel-item">
+              <span class="channel-icon">✦</span>
+              <div class="channel-detail">
+                <span>Horario de Atención</span>
+                <strong>Lunes a Sábado: 09:00 — 20:00 hs</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Nombre & Apellido *</label>
+              <input type="text" id="contactName" name="name" class="form-control" placeholder="Ej. Mariana Gómez" required>
+            </div>
+            <div class="form-group">
+              <label for="contactPhone">WhatsApp de Contacto *</label>
+              <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="Ej. +58 412 1234567" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactEventType">Tipo de Celebración</label>
+              <select id="contactEventType" name="eventType" class="form-control">
+                <option value="Cumpleaños Infantil">Cumpleaños Infantil</option>
+                <option value="Cumpleaños Adulto / Hito" selected>Cumpleaños Adulto / Hito</option>
+                <option value="XV Años">XV Años</option>
+                <option value="Bienvenida al Bebé / Revelación">Bienvenida al Bebé / Revelación</option>
+                <option value="Fiesta Privada Exclusiva">Fiesta Privada Exclusiva</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactDate">Fecha Estimada</label>
+              <input type="date" id="contactDate" name="date" class="form-control">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Concepto o Temática en Mente *</label>
+            <textarea id="contactMessage" name="message" class="form-control" placeholder="Describe los colores, espacio o requerimientos especiales..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="btnSubmitContact" style="width: 100%; padding: 18px;">
+            <span>Solicitar Propuesta Exclusiva</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-monogram brand-monogram--footer" style="margin-bottom: 16px;">
+            <img src="assets/images/logo-dulces-momentos.png" alt="Logo de Dulces Momentos" width="96" height="96">
+          </div>
+          <span class="brand-title" style="display: block; margin-bottom: 6px;">Dulces Momentos</span>
+          <p>
+            Alquiler de decoración y repostería personalizada para quienes buscan transformar sus celebraciones en momentos imborrables.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#tortas">Tortas</a></li>
+            <li><a href="#cotizador">Calculador</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#pagos">Pagos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Disciplinas</h4>
+          <ul class="footer-links">
+            <li><a href="#servicios">Escenografías con Globos</a></li>
+            <li><a href="#servicios">Tortas Esculturales</a></li>
+            <li><a href="#servicios">Celebraciones de Hito</a></li>
+            <li><a href="#servicios">Mesas Dulces de Autor</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul class="footer-links">
+            <li><a href="#contacto">Solicitar Cotización</a></li>
+            <li><a href="https://wa.me/584241238023" target="_blank" rel="noopener">Canal de WhatsApp</a></li>
+            <li><a href="https://instagram.com/dulcesmomentos" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="#filosofia">Nuestra Filosofía</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dulces Momentos. Todos los derechos reservados.</p>
+        <p style="letter-spacing: 2px;">PALETA: MORADO CLARO • CIAN • ROSADO • NEGRO • BLANCO</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+      <img src="" alt="" class="lightbox-img" id="lightboxImg">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/584241238023?text=Hola%20Dulces%20Momentos!%20Deseo%20cotizar%20un%20evento%20exclusivo" target="_blank" class="whatsapp-float-btn" id="floatingWhatsapp" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24">
+      <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-5.46-4.45-9.91-9.91-9.91zm5.79 14.07c-.24.68-1.4 1.28-1.95 1.34-.54.06-1.24.1-3.66-.9-2.52-1.04-4.14-3.6-4.26-3.77-.13-.17-1.02-1.36-1.02-2.59 0-1.24.65-1.85.88-2.1.24-.25.52-.31.69-.31.18 0 .35 0 .5.01.16.01.37-.06.58.44.22.52.74 1.8.8 1.93.07.13.11.29.02.47-.09.18-.14.29-.27.45-.14.15-.29.34-.41.46-.14.13-.28.28-.12.56.16.27.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.43.11.59-.07.16-.18.69-.8.88-1.08.18-.27.37-.23.62-.14.25.09 1.58.74 1.85.88.27.13.45.2.52.31.06.12.06.69-.18 1.37z"/>
+    </svg>
+  </a>
+
+  </div><!-- /.site-content -->
+
+  <!-- Main JavaScript -->
+  <script src="js/main.js?v=7"></script>
+  <!-- Intro & Animation Orchestrator (loads after main to ensure DOM readiness) -->
+  <script src="js/intro.js?v=7"></script>
+</body>
+</html>
